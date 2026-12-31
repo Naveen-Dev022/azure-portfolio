@@ -73,7 +73,7 @@
 }
 
 .timeline-card:hover {
-  transform: translateY(-5px) scale(1.2);
+  transform: translateY(-4px) scale(1.03);
 }
 
 .icon {
@@ -96,7 +96,7 @@
 @keyframes fadeUp {
   to {
     opacity: 1;
-    transform: translateY();
+    transform: translateY(0);
   }
 }
 
@@ -133,7 +133,7 @@
 
   .timeline-item {
     width: 100%;
-    padding-left: 40px;
+    padding: 20px 16px 20px 40px;
     text-align: left;
   }
 

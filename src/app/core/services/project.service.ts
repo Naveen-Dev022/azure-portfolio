@@ -12,7 +12,7 @@ export class ProjectService {
         title: 'EMF',
         description: 'Hosted on Premises (CompanyProject)',
         imageUrl: this.storageBaseUrl + 'emf.jpeg',
-        githubUrl: '',
+        githubUrl: undefined,
       },
       {
         title: 'Azure Portfolio',
@@ -24,7 +24,7 @@ export class ProjectService {
         title: 'AI Interview App',
         description: 'Angular + Azure Functions',
         imageUrl: this.storageBaseUrl + 'ai interview.jpeg',
-        githubUrl: 'https://github.com/yourrepo2',
+        githubUrl: undefined,
       },
     ];
   }
